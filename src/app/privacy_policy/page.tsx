@@ -147,9 +147,9 @@ const PrivacyPolicy: React.FC = () => {
                   The registered office of Remitbee Incorporated is located at:
                 </p>
                 <address className="text-gray-700 leading-relaxed not-italic bg-gray-50 p-4 rounded-md border-l-4" style={{ borderLeftColor: '#F07000' }}>
-                  2 Robert Speck Parkway, Suite #620,<br />
-                  Mississauga, Ontario, L4Z 1H8,<br />
-                  Canada.
+                 No. 36/1, 3rd floor, Ceebros Knowledge Tower, Little Mount,<br />
+                  Saidapet, Chennai, Tamil Nadu 600015<br />
+                  India.
                 </address>
 
                 <h3 className="text-xl font-semibold text-gray-900 mb-3 mt-6">2.3 Data Protection Officer</h3>
@@ -160,7 +160,7 @@ const PrivacyPolicy: React.FC = () => {
                 <div className="text-gray-700 leading-relaxed bg-gray-50 p-4 rounded-md border-l-4" style={{ borderLeftColor: '#F07000' }}>
                   <p className="font-medium">People Operations – Team Lead</p>
                   <p>Data Protection Officer</p>
-                  <p>Email: <a href="mailto:hr@remitbee.com" className="text-blue-600 hover:underline">hr@remitbee.com</a></p>
+                  <p>Email: <a href="mailto:beehubhr@gmail.com" className="text-blue-600 hover:underline">beehubhr@gmail.com</a></p>
                 </div>
 
                 <h3 className="text-xl font-semibold text-gray-900 mb-3 mt-6">2.4 Contact Information</h3>
@@ -169,7 +169,7 @@ const PrivacyPolicy: React.FC = () => {
                   contact us via email at:
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  <a href="mailto:hr@remitbee.com" className="text-blue-600 hover:underline font-medium">hr@remitbee.com</a>
+                  <a href="mailto:beehubhr@gmail.com" className="text-blue-600 hover:underline font-medium">beehubhr@gmail.com</a>
                 </p>
                 <p className="text-gray-700 leading-relaxed">
                   We will make every effort to respond to all privacy-related inquiries within a reasonable time frame, and
@@ -610,7 +610,7 @@ const PrivacyPolicy: React.FC = () => {
                   to their respective organisation's administrator or by contacting BeehubHR support at:
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  <a href="mailto:hr@remitbee.com" className="text-blue-600 hover:underline font-medium">hr@remitbee.com</a>
+                  <a href="mailto:beehubhr@gmail.com" className="text-blue-600 hover:underline font-medium">beehubhr@gmail.com</a>
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-4">
                   Upon receiving a valid request, the organisation or BeehubHR team will process the deletion in accordance
@@ -659,7 +659,7 @@ const PrivacyPolicy: React.FC = () => {
                   <li>The right to lodge a complaint with a competent supervisory authority in the EEA or UK.</li>
                 </ul>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  Requests to exercise these rights may be submitted to <a href="mailto:hr@remitbee.com" className="text-blue-600 hover:underline">hr@remitbee.com</a> and will be handled in
+                  Requests to exercise these rights may be submitted to <a href="mailto:beehubhr@gmail.com" className="text-blue-600 hover:underline">beehubhr@gmail.com</a> and will be handled in
                   accordance with applicable law.
                 </p>
 
@@ -700,7 +700,7 @@ const PrivacyPolicy: React.FC = () => {
                   California residents may exercise their rights or submit questions by contacting:
                 </p>
                 <p className="text-gray-700 leading-relaxed mb-4">
-                  <a href="mailto:hr@remitbee.com" className="text-blue-600 hover:underline font-medium">hr@remitbee.com</a>
+                  <a href="mailto:beehubhr@gmail.com" className="text-blue-600 hover:underline font-medium">beehubhr@gmail.com</a>
                 </p>
 
                 <h3 className="text-xl font-semibold text-gray-900 mb-3 mt-6">9.10 Additional Rights for Users in India (DPDP Act)</h3>
@@ -806,12 +806,12 @@ const PrivacyPolicy: React.FC = () => {
                   BeehubHR Platform, you may contact us at:
                 </p>
                 <address className="text-gray-700 leading-relaxed not-italic bg-gray-50 p-6 rounded-md border-l-4" style={{ borderLeftColor: '#F07000' }}>
-                  <strong>Remitbee Incorporated</strong><br />
-                  2 Robert Speck Parkway, Suite #620<br />
-                  Mississauga, Ontario, L4Z 1H8<br />
-                  Canada<br />
+        
+                 No. 36/1, 3rd floor, Ceebros Knowledge Tower, Little Mount,<br />
+                  Saidapet, Chennai, Tamil Nadu 600015<br />
+                  India.
                   <br />
-                  Email: <a href="mailto:hr@remitbee.com" className="text-blue-600 hover:underline font-medium">hr@remitbee.com</a>
+                  Email: <a href="mailto:beehubhr@gmail.com" className="text-blue-600 hover:underline font-medium">beehubhr@gmail.com</a>
                 </address>
               </section>
             </main>
