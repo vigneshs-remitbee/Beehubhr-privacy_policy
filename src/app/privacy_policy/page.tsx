@@ -101,8 +101,8 @@ const PrivacyPolicy: React.FC = () => {
                 </ul>
               </nav>
               
-              <div className="fixed bottom-52 left-4 lg:left-auto  w-76 bg-[#FDF2ED] rounded-lg p-4  border border-[#C9C5C4] mt-7">
-                <p className="text-sm text-gray-700 w-56 px-2">
+              <div className="fixed bottom-52 left-4 lg:left-auto  w-64 bg-[#FDF2ED] rounded-lg p-4  border border-[#C9C5C4] mt-7">
+                <p className="text-sm text-gray-700 w-57 px-2">
                   <span className="font-semibold">Last Updated</span><br />
                   November 2025
                 </p>
